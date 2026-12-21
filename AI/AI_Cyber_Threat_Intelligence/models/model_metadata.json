@@ -1,0 +1,123 @@
+{
+  "model_name": "Logistic Regression",
+  "trained_at": "2026-12-20T15:05:29.000Z",
+  "target_definition": "Official NVD CVSS Severity (Critical/High/Medium/Low)",
+  "note": "ML predictions are separate from official CVSS and EPSS scores.",
+  "train_rows": 75,
+  "test_rows": 25,
+  "classes": [
+    "Critical",
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "best_metrics": {
+    "model_name": "Logistic Regression",
+    "accuracy": 0.68,
+    "precision": 0.7048,
+    "recall": 0.68,
+    "f1_score": 0.6892,
+    "labels": [
+      "Critical",
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        1,
+        6
+      ]
+    ]
+  },
+  "all_models": [
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.68,
+      "precision": 0.7048,
+      "recall": 0.68,
+      "f1_score": 0.6892,
+      "labels": [
+        "Critical",
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.64,
+      "precision": 0.655,
+      "recall": 0.64,
+      "f1_score": 0.6365,
+      "labels": [
+        "Critical",
+        "High",
+        "Medium"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          10,
+          2
+        ],
+        [
+          0,
+          5,
+          6
+        ]
+      ]
+    }
+  ]
+}

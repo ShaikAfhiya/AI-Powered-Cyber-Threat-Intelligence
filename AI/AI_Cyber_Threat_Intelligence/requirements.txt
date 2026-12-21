@@ -1,0 +1,36 @@
+# Phase 1 dependencies
+requests==2.32.3
+python-dotenv==1.0.1
+
+# Phase 2 dependencies (data cleaning and merging)
+pandas==2.2.3
+
+# Phase 3 dependencies (interactive charts)
+plotly==5.24.1
+
+# Phase 4 dependencies (Machine Learning risk prioritisation)
+numpy>=1.26.4,<2.2
+scikit-learn>=1.5.0
+xgboost>=2.1.0
+joblib>=1.4.0
+
+# Phase 7 dependencies (Generative AI + RAG + FAISS vector search)
+faiss-cpu>=1.8.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-google-genai>=2.0.0
+
+# Phase 8 dependencies (Knowledge Graph)
+networkx>=3.2
+
+# Phase 9 dependencies (FastAPI backend)
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.0.0
+
+# Phase 10 dependencies (Streamlit SOC dashboard)
+streamlit>=1.38.0
+
+# Phase 5 optional dependencies (Pretrained Transformer NER — large download ~1-2 GB)
+# Install only when running with `--use-transformer`:
+#   pip install torch transformers
