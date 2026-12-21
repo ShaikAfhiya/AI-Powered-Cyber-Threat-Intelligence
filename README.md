@@ -270,7 +270,7 @@ AI_Cyber_Threat_Intelligence/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone 
+git clone https://github.com/ShaikAfhiya/AI-Powered-Cyber-Threat-Intelligence
 cd AI_Cyber_Threat_Intelligence
 ```
 
